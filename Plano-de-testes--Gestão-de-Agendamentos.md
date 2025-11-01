@@ -50,6 +50,46 @@ Definir aqui.
 ---
 
 
+### US05 : Como manicure, quero cancelar um agendamento para liberar o horário na agenda. 
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|-------------------|--------|
+|  1 | Realizar cancelamento após a adição de um novo atendimento | Novo atendimento deve ser cancelado| API |
+|  2 | Realizar cancelamento de atendimento já concluído          | Não deve ser possível cancelar          | API |
+
+
+---
+
+---
+
+
+### US06 : Como manicure, quero concluir um agendamento para registrar que o serviço foi realizado. 
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|-------------------|--------|
+|  1 | Realizar conclusão após a adição de um novo atendimento | Novo atendimento deve ser concluído| API |
+|  2 | Realizar conclusão de atendimento já cancelado          | Não deve ser possível concluir        | API |
+
+---
+
+
+### US07 : Como manicure, quero visualizar os detalhes de um atendimento específico, incluindo dados do cliente, serviços, valores e horários, para ter informações completas do serviço prestado. 
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|-------------------|--------|
+|  1 | visualizar dados de um atendimento concluído | ver dados do atendimento| API |
+|  2 | visualizar dados de um atendimento pendente  | ver dados do atendimento| API |
+
+---
+
+
+### US08 : Como manicure, quero que o sistema impeça o agendamento de horários conflitantes para evitar sobreposição de atendimentos.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|-------------------|--------|
+|  1 | cadastrar atendimentos em horários iguais | Não permitir atendimento | API |
+
+
 
 ## 4. Missões de Teste Exploratório
 
