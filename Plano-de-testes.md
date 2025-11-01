@@ -15,7 +15,7 @@ Definir aqui.
 
 | Código | Descrição | Esforço |
 |--------|-------------------------------------------------------------------------------------------------------------------------------|-------|
-|  US01  |  Como manicure, quero cadastrar um novo cliente informando nome, telefone e endereço para manter o registro dos meus clientes.| 40 min|
+|  US01  | Como manicure, quero cadastrar um novo cliente informando nome, telefone e endereço para manter o registro dos meus clientes. | 40 min|
 |  US02  | Como manicure, quero listar todos os clientes cadastrados para consultar rapidamente os dados de contato.                     | 40 min|
 
 
@@ -24,35 +24,26 @@ Definir aqui.
 
 Definir aqui.
 
-### Código da US: Descrição da US
+### US01: Como manicure, quero cadastrar um novo cliente informando nome, telefone e endereço para manter o registro dos meus clientes.
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|-------------------|--------|
-|    |          |                   |        |
-|    |          |                   |        |
-|    |          |                   |        |
+|  1 | O armazenamento correto das informações da cliente | Os dados da cliente serem salvos  | API |
+|  2 | A obrigatoriedade dos campos                       | todos os campos serem obrigatórios| API |
+
 
 ---
 
-### Código da US: Descrição da US
+### US02 : Como manicure, quero listar todos os clientes cadastrados para consultar rapidamente os dados de contato. 
 
 | ID | Condição | Resultado Esperado | Camada |
 |----|----------|-------------------|--------|
-|    |          |                   |        |
-|    |          |                   |        |
-|    |          |                   |        |
+|  1 | Realizar listagem após a adição de um novo cliente | Novo Cliente deve ser adicionado | API |
+|  2 | Realizar listagem com banco vazio                  | Não deve ser retornado nada      | API |
+
 
 ---
 
-### Código da US: Descrição da US
-
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|-------------------|--------|
-|    |          |                   |        |
-|    |          |                   |        |
-|    |          |                   |        |
-
----
 
 ## 4. Missões de Teste Exploratório
 
