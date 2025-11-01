@@ -15,8 +15,12 @@ Definir aqui.
 
 | Código | Descrição | Esforço |
 |--------|-------------------------------------------------------------------------------------------------------------------------------|-------|
-|  US01  | Como manicure, quero marcar um horário para um cliente, informando os serviços, valor, data, hora de início e fim, para organizar minha agenda. | 40 min|
-|  US02  | Como manicure, quero listar todos os clientes cadastrados para consultar rapidamente os dados de contato.                     | 40 min|
+|  US03  | Como manicure, quero marcar um horário para um cliente, informando os serviços, valor, data, hora de início e fim, para organizar minha agenda.  | 40 min|
+|  US04  | Como manicure, quero visualizar todos os agendamentos já feitos para planejar meu dia de trabalho.                    | 10 min|
+|  US05  | Como manicure, quero cancelar um agendamento para liberar o horário na agenda.                   | 10 min|
+|  US06  | Como manicure, quero concluir um agendamento para registrar que o serviço foi realizado.                    | 10 min|
+|  US07  | Como manicure, quero visualizar os detalhes de um atendimento específico, incluindo dados do cliente, serviços, valores e horários, para ter informações completas do serviço prestado.                    | 10 min|
+|  US08  | Como manicure, quero que o sistema impeça o agendamento de horários conflitantes para evitar sobreposição de atendimentos.                    | 10 min|
 
 
 
