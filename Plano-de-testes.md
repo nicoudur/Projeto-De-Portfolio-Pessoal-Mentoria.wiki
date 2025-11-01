@@ -5,7 +5,7 @@ _Baseado na ISO-29119-3_
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
 
-Definir aqui.
+Gestão de clientes Estimativa geral de Esforço em testes simples.
 
 ---
 
@@ -14,12 +14,11 @@ Definir aqui.
 Definir aqui.
 
 | Código | Descrição | Esforço |
-|--------|-----------|---------|
-|        |           |         |
-|        |           |         |
-|        |           |         |
+|--------|-------------------------------------------------------------------------------------------------------------------------------|-------|
+|  US01  |  Como manicure, quero cadastrar um novo cliente informando nome, telefone e endereço para manter o registro dos meus clientes.| 40 min|
+|  US02  | Como manicure, quero listar todos os clientes cadastrados para consultar rapidamente os dados de contato.                     | 40 min|
 
----
+
 
 ## 3. Condições de Teste e Camadas
 
