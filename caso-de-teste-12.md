@@ -3,19 +3,19 @@
 **Baseado na ISO-29119-3**
 
 ## ID
-11
+12
 
 ## Título
-Validar que é possível ver um  atendimento especifico 
+Validar que é possível ver o faturamento 
 
 ## Prioridade
 média
 
 ## Rastreabilidade
-RF08
+RF09
 
 ## Pré-Condições
-- id de um atendimento marcado 
+
 - Número de token válido de autenticação
 
 
@@ -23,10 +23,11 @@ RF08
 
 | Passo | Ação | Resultado Esperado |
 |------|------|-------------------|
-| 1 | Enviar requisição post Agendamentos/{id} com o id de um atendimento marcado | mensagem de sucesso é apresentada|
+| 1 | Enviar requisição get /faturamento | mensagem de sucesso é apresentada|
 
 ## Pós-Condições
-- deve apresentar esse atendimento especifico ao usuário 
+- deve apresentar o faturamento atual da manicure
+
 
 ---
 Material extraído do curso Modelagem, Documentação e Execução de Testes com Júlio de Lima.
