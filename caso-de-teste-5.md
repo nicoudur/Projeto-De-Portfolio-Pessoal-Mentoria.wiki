@@ -12,7 +12,7 @@ Validar que ao realizar a listagem de clientes sem o token válido Não é retor
 baixa
 
 ## Rastreabilidade
-RF02
+RF10
 
 ## Pré-Condições
 - Número de token inválido de autenticação
