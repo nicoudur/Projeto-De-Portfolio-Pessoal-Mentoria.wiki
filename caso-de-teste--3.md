@@ -12,7 +12,7 @@ Validar que o cadastro do cliente sem token não é realizado
 média
 
 ## Rastreabilidade
-RF01
+RF10
 
 ## Pré-Condições
 - Ter dados da nova cliente
