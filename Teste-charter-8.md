@@ -1,6 +1,6 @@
 ## 🎯 Test Charter
 
-**Explore** Endpoint get /agendamentos
+**Explore** Endpoint get /agendamentos/id
 
 **Com** Swagger e postman  
 
