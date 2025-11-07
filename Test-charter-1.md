@@ -4,4 +4,4 @@
 
 **Com** Swagger e postman  
 
-**Para descobrir** se ele responde corretamente todas as requisições
+**Para descobrir** se ele tem Comportamentos inesperados
